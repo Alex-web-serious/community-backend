@@ -6,3 +6,7 @@ build
 .expo-shared
 npm-debug.log*
 yarn-error.log*
+node_modules
+.env
+.env.*
+
